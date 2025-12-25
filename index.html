@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Organizador de Estudos 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>📚 Organizador de Estudos 2026</h1>
+
+    <!-- MATÉRIAS -->
+    <section class="card">
+      <h2>Matérias</h2>
+      <input type="text" id="materiaInput" placeholder="Ex: Matemática">
+      <button onclick="adicionarMateria()">Adicionar</button>
+      <ul id="listaMaterias"></ul>
+    </section>
+
+    <!-- TAREFAS -->
+    <section class="card">
+      <h2>Tarefas de Estudo</h2>
+      <input type="text" id="tarefaInput" placeholder="Ex: Revisar equações">
+      <button onclick="adicionarTarefa()">Adicionar</button>
+      <ul id="listaTarefas"></ul>
+    </section>
+
+    <!-- PROVAS -->
+    <section class="card">
+      <h2>Provas</h2>
+      <input type="text" id="provaInput" placeholder="Ex: Prova de História">
+      <input type="date" id="dataProva">
+      <button onclick="adicionarProva()">Salvar</button>
+      <ul id="listaProvas"></ul>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
